@@ -16,6 +16,10 @@ html, body {
     background-color: var(--color3);
 }
 
+h2 {
+    font-size: 48px;
+}
+
 ul, li {
     padding: 0;
 }
@@ -61,6 +65,20 @@ a {
     text-decoration: none;
 }
 
+button {
+    background-color: var(--color2);
+    color: var(--color1);
+    width: fit-content;
+    padding: 10px 25px;
+    border-radius: 99px;
+    border: none;
+}
+
+button:hover {
+    background-color: var(--color1);
+    color: var(--color2)
+}
+
 .submenu {
     display:none;
     position: absolute;
@@ -68,7 +86,7 @@ a {
 }
 
 .submenu li {
-    margin-top: 5px;
+    margin-top: 1px;
     background-color: var(--color1hover);
     padding: 5px 15px;
 }
@@ -85,4 +103,75 @@ a {
 header > nav > ul > li:hover .submenu {
     display: flex;
     flex-direction: column;
+}
+
+#hero {
+    width: 100vw;
+    height: 75vh;
+    background-color: white;
+}
+
+#hero #card2, #hero #card3 {
+    display: none;
+}
+
+#card1, #card2, #card3 {
+    object-fit: cover;
+    height: 100%;
+    background-image: url(../imagens/frape-frajolinha.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    text-transform: uppercase;
+}
+
+#hero h5 {
+    border: 2px solid var(--color2);
+    padding: 5px 20px;
+    width: fit-content;
+    border-radius: 99px;
+    color: var(--color1);
+}
+
+#hero h2 {
+    color: var(--color1);
+    font-size: 56px;
+}
+
+#hero p {
+    color: var(--color1);
+}
+
+#hero button {
+    
+}
+
+#hero-botoes {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 10px;
+    gap: 15px;
+    margin-top: -50px;
+    margin-bottom: 50px;
+}
+
+#botao1 {
+    border: 2px solid var(--color1);
+    width: 15px;
+    height: 15px;
+    border-radius: 99px;
+    background-color: var(--color2);
+
+}
+#botao2, #botao3 {
+    border: 2px solid var(--color1);
+    width: 15px;
+    height: 15px;
+    border-radius: 99px;
+
 }
