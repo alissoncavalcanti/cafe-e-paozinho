@@ -1,0 +1,20 @@
+:root {
+    --font1: "Motor", sans-serif;
+    --font2: "Jost", sans-serif;
+}
+
+html, body {
+    font-family: var(--font1);
+    margin: 0px;
+    padding: 0px;
+    width: 100vw;
+    overflow-x:hidden;
+}
+
+#logo-header {
+    width: 100px;
+}
+
+#logo-footer {
+    width: 200px;
+}
