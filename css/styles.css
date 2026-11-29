@@ -1,6 +1,10 @@
 :root {
     --font1: "Motor", sans-serif;
     --font2: "Jost", sans-serif;
+    --color1: #42210b;
+    --color1hover: #2f1708;
+    --color2: #fc7f3a;
+    --color3: #f2f2f2;
 }
 
 html, body {
@@ -9,6 +13,11 @@ html, body {
     padding: 0px;
     width: 100vw;
     overflow-x:hidden;
+    background-color: var(--color3);
+}
+
+ul, li {
+    padding: 0;
 }
 
 #logo-header {
@@ -17,4 +26,63 @@ html, body {
 
 #logo-footer {
     width: 200px;
+}
+
+header {
+    background-color: var(--color1);
+}
+
+header > nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav ul li a {
+    color: white;
+}
+
+header nav ul li a:hover {
+    color: var(--color2);
+}
+
+nav > ul {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.submenu {
+    display:none;
+    position: absolute;
+    margin-left: -10px;
+}
+
+.submenu li {
+    margin-top: 5px;
+    background-color: var(--color1hover);
+    padding: 5px 15px;
+}
+
+.submenu li:hover {
+    background-color: var(--color2);
+    color: var(--color1)
+}
+
+.submenu li a:hover {
+    color: white
+}
+
+header > nav > ul > li:hover .submenu {
+    display: flex;
+    flex-direction: column;
 }
