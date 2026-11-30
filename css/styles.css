@@ -14,6 +14,7 @@ html, body {
     width: 100vw;
     overflow-x:hidden;
     background-color: var(--color3);
+    box-sizing: border-box;
 }
 
 h2 {
@@ -34,6 +35,7 @@ ul, li {
 
 header {
     background-color: var(--color1);
+    padding: 30px;
 }
 
 header > nav {
@@ -216,7 +218,6 @@ header > nav > ul > li:hover .submenu {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
-    /* max-width: 500px; */
     text-align: center;
     margin: 0 auto;
 }
@@ -299,7 +300,7 @@ header > nav > ul > li:hover .submenu {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    gap: 50px;
+    gap: 20px;
 }
 
 #valores {
@@ -368,6 +369,7 @@ header > nav > ul > li:hover .submenu {
 
 #info-contato p {
     color: white;
+    font-family: var(--font2);
 }
 
 #contato-info {
@@ -400,6 +402,14 @@ form {
 
 form button {
     width: 100%;
+}
+
+form input, form textarea {
+    padding: 10px;
+}
+
+form label {
+    text-align: start;
 }
 
 .botoes {
@@ -437,4 +447,137 @@ footer nav li a:hover {
 
 #assinatura a {
     color: var(--color2)
+}
+
+.btn-personalizado {
+    background-color: var(--color1);
+    color: var(--color2);
+    border-radius: 99px;
+    padding: 10px 25px;
+    border: none;
+}
+.btn-personalizado:hover {
+    background-color: white;
+    color: var(--color1);
+}
+
+.navbar .nav-link { color: white; }
+.navbar .nav-link:hover,
+.navbar .nav-link:focus { color: var(--color2); }
+.navbar .dropdown-menu {
+    background-color: var(--color1hover);
+    border: none;
+    border-radius: 0 0 8px 8px;
+}
+.navbar .dropdown-item { color: white; }
+.navbar .dropdown-item:hover {
+    background-color: var(--color2);
+    color: var(--color1);
+}
+
+.produto.card {
+    border: none;
+    background: transparent;
+    text-align: center;
+}
+.produto .card-title {
+    text-transform: uppercase;
+    color: var(--color1);
+    font-size: 1.25rem;
+}
+.produto-img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+#historia, #empresa, #adocao {
+    padding: 50px 0;
+}
+
+#historia img, #empresa img {
+    border-radius: 15px;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+#adocao img {
+    border-radius: 15px;
+    max-width: 100%;
+    height: auto;
+}
+
+#historia-txt, #empresa-txt {
+    max-width: 100%;
+}
+
+#missao-visao-valores {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 50px 15px; }
+
+#missao-visao {
+    display: flex;
+}
+
+#valores {
+    display: flex;
+}
+
+#contato-info {
+    max-width: 100%;
+}
+
+#form { max-width: 500px;
+    margin: 0 auto;
+    text-align: center; 
+}
+
+form {
+    max-width: 100%;
+}
+
+@media (max-width: 768px) {
+
+    h2 {
+        font-size: 32px;
+    }
+
+    #hero h2 {
+        font-size: 36px;
+    }
+
+    #hero {
+        min-height: 50vh;
+    }
+
+    #hero-botoes {
+        margin-top: 10px;
+    }
+
+    .hero-text {
+        padding: 20px;
+    }
+
+    footer nav {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+    }
+
+    footer nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .produto.card {
+        margin: 0 auto
+    };
+
+    .align-items-center {
+        padding: 20px;
+    }
 }

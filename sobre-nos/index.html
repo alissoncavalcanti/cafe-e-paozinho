@@ -5,83 +5,112 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Café e Pãozinho | Cat Café Rio Preto</title>
     <link rel="stylesheet" href="https://use.typekit.net/txa2foe.css">
-    <link rel="stylesheet" href="../css/styles.css">
+    
     <script defer src="../js/scripts.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
     <link rel="shortcut icon" href="../imagens/Ícone.svg" type="image/x-icon">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
 </head>
 <body>
-    <header class="p-8">
-        <nav>
-            <a href="../index.html"><img id="logo-header" src="../imagens/Logo escuro.svg" alt="Logo Café e Pãozinho"></a>
-            <ul>
-                <li><a href="../index.html">Início</a></li>
-                <li><a href="">Cardápio</a>
-                    <ul class="submenu">
-                        <li><a href="">Cafés</a></li>
-                        <li><a href="">Frapês</a></li>
-                        <li><a href="">Salgados</a></li>
-                        <li><a href="">Linha Pet</a></li>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: var(--color1);">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">
+                    <img id="logo-header" src="../imagens/Logo escuro.svg" alt="Logo Café e Pãozinho">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Início</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Cardápio</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="">Cafés</a></li>
+                                <li><a class="dropdown-item" href="">Frapês</a></li>
+                                <li><a class="dropdown-item" href="">Salgados</a></li>
+                                <li><a class="dropdown-item" href="">Linha Pet</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../sobre-nos/index.html">Sobre nós</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../contato/index.html">Contato</a></li>
                     </ul>
-                </li>
-                <li><a href="">Sobre nós</a></li>
-                <li><a href="../contato/index.html">Contato</a></li>
-            </ul>
+                </div>
+            </div>
         </nav>
     </header>
     <main>
-       <div id="historia">
-        <img src="../imagens/equipe.jpg" alt="">
-        <div id="historia-txt">
-            <h2>Nossa história</h2>
-            <p>A Café e Pãozinho nasceu do amor por gatos e o objetivo de criar um espaço aconchegante para os cat lovers de São José do Rio Preto e região.</p>
-            <p>Desde 2008, Alisson Cavalcanti, Aline Cavalcanti e Pedro Cupini combinaram suas áreas de atuação - design, arquitetura e tecnologia - para a construção de um espaço completamente novo e com uma proposta especial: acolher a todos.</p>
+        <div id="historia" class="container-fluid">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-lg-6 text-center">
+                        <img src="../imagens/equipe.jpg" alt="Equipe do Café e Pãozinho" class="img-fluid">
+                    </div>
+                    <div id="historia-txt" class="col-12 col-lg-6">
+                        <h2>Nossa história</h2>
+                        <p>A Café e Pãozinho nasceu do amor por gatos e o objetivo de criar um espaço aconchegante para os cat lovers de São José do Rio Preto e região.</p>
+                        <p>Desde 2008, Alisson Cavalcanti, Aline Cavalcanti e Pedro Cupini combinaram suas áreas de atuação - design, arquitetura e tecnologia - para a construção de um espaço completamente novo e com uma proposta especial: acolher a todos.</p>
+                    </div>
+                </div>
+            </div>
         </div>
-       </div>
-       <div id="missao-visao-valores">
-            <div id="missao-visao">
-                <div id="missao">
+
+        <div id="missao-visao-valores" class="container">
+            <div id="missao-visao" class="row g-4 justify-content-center text-center">
+                <div id="missao" class="col-12 col-md-6">
                     <i class="bi bi-arrow-up-right-circle-fill"></i>
                     <h2>Missão</h2>
                     <p>Nossa missão é proporcionar experiências positivas aos cat lovers de Rio Preto</p>
                 </div>
-                <div id="visao">
+                <div id="visao" class="col-12 col-md-6">
                     <i class="bi bi-eye-fill"></i>
                     <h2>Visão</h2>
                     <p>Nossa visão envolve cuidado com todas as formas de vida através do respeito</p>
                 </div>
             </div>
-            <div>
+            <div class="text-center">
                 <i class="bi bi-chat-dots-fill"></i>
                 <h2>Valores</h2>
-                <div id="valores">
-                    <div class="valor">
-                        <h3>Respeito</h3>
-                        <p>Respeito ao cliente, seja humano ou felino, como DNA da marca</p>
+            </div>
+            <div id="valores" class="row g-4 justify-content-center text-center">
+                <div class="valor col-12 col-md-4">
+                    <h3>Respeito</h3>
+                    <p>Respeito ao cliente, seja humano ou felino, como DNA da marca</p>
+                </div>
+                <div class="valor col-12 col-md-4">
+                    <h3>Conforto</h3>
+                    <p>Ambiente limpo e confortável para a melhor experiência do consumidor</p>
+                </div>
+                <div class="valor col-12 col-md-4">
+                    <h3>Qualidade</h3>
+                    <p>O sabor e a qualidade da comida são nossas prioridades</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="empresa" class="container-fluid">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div id="empresa-txt" class="col-12 col-lg-6">
+                        <h2>A empresa</h2>
+                        <p>A Café e Pãozinho foi fundada em 2008 em São José do Rio Preto e participou de programas de financiamento para poder sair do papel.</p>
+                        <p>A partir de 2010 venceu diversos concursos de culinária e esteve presente em eventos da região para divulgar seus serviços.</p>
                     </div>
-                    <div class="valor">
-                        <h3>Conforto</h3>
-                        <p>Ambiente limpo e confortável para a melhor experiência do consumidor</p>
-                    </div>
-                    <div class="valor">
-                        <h3>Qualidade</h3>
-                        <p>O sabor e a qualidade da comida são nossas prioridades</p>
+                    <div class="col-12 col-lg-6 text-center">
+                        <img src="../imagens/fachada.jpg" alt="Fachada do Café e Pãozinho" class="img-fluid">
                     </div>
                 </div>
             </div>
-       </div>
-       <div id="empresa">
-        <div id="empresa-txt">
-            <h2>A empresa</h2>
-            <p>A Café e Pãozinho foi fundada em 2008 em São José do Rio Preto e participou de programas de financiamento para poder sair do papel.</p>
-            <p>A partir de 2010 venceu diversos concursos de culinária e esteve presente em eventos da região para divulgar seus serviços.</p>
         </div>
-        <img src="../imagens/fachada.jpg" alt="">
-       </div>
     </main>
     <footer>
         <nav>
