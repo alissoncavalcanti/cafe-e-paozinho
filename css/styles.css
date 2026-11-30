@@ -239,10 +239,101 @@ header > nav > ul > li:hover .submenu {
     flex-direction: row;
     justify-content: center;
     gap: 50px;
+    color: var(--color1)
+}
+
+#adocao h2 {
+    text-transform: uppercase;
 }
 
 #adocao img {
     border-radius: 15px;
+}
+
+#historia {
+    background-color: var(--color2);
+    padding: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+    color: var(--color1);
+}
+
+#historia h2 {
+    text-transform: uppercase;
+}
+
+#historia-txt {
+    max-width: 400px;
+}
+
+#historia img {
+    border-radius: 15px;
+    width: 500px;
+}
+
+#missao-visao-valores {
+    background-color: var(--color3);
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#missao-visao-valores h2, #missao-visao-valores h3 {
+    text-transform: uppercase;
+    color: var(--color2)
+}
+
+#missao-visao-valores .bi {
+    color: var(--color1);
+    font-size: 32px;
+}
+
+#missao-visao {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+}
+
+#valores {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+}
+
+.valor {
+    flex: 1;
+}
+
+#empresa {
+    background-color: var(--color2);
+    padding: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+    color: var(--color1);
+}
+
+#empresa h2 {
+    text-transform: uppercase;
+}
+
+#empresa-txt {
+    max-width: 400px;
+}
+
+#empresa img {
+    border-radius: 15px;
+    width: 500px;
 }
 
 .botoes {
@@ -276,4 +367,8 @@ footer nav li a:hover {
     font-family: var(--font2);
     font-size: 12px;
     margin: 0;
+}
+
+#assinatura a {
+    color: var(--color2)
 }
