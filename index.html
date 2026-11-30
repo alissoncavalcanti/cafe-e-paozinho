@@ -37,75 +37,92 @@
     <main>
         <div id="hero">
             <div class="hero-card" id="card1">
-                <h5>Novidade <i class="bi bi-cup"></i></h5>
-                <h2>Frapê Frajolinha</h2>
-                <p>Nova bebida fria com a cara do verão</p>
-                <button>Conheça <i class="bi bi-chevron-double-right"></i></button>
+                <div class="hero-text">
+                    <h5>Novidade <i class="bi bi-cup"></i></h5>
+                    <h2>Frapê Frajolinha</h2>
+                    <p>Nova bebida fria com a cara do verão</p>
+                    <button>Conheça <i class="bi bi-chevron-double-right"></i></button>
+                </div>
             </div>
             <div class="hero-card" id="card2">
-                <h5>Clássicos <i class="bi bi-cup"></i></h5>
-                <h2>Pingado Miadinho</h2>
-                <p>Um clássico é um clássico</p>
-                <button>Conheça <i class="bi bi-chevron-double-right"></i></button>
+                <div class="hero-text">
+                    <h5>Clássicos <i class="bi bi-cup"></i></h5>
+                    <h2>Pingado Miadinho</h2>
+                    <p>Um clássico é um clássico</p>
+                    <button>Conheça <i class="bi bi-chevron-double-right"></i></button>
+                </div>
             </div>
             <div class="hero-card" id="card3">
-                <h5>Adote <i class="bi bi-flower1"></i></h5>
-                <h2>Nosso lar temporário</h2>
-                <p>Conheça os gatinhos disponíveis para adoção</p>
-                <button>Conheça <i class="bi bi-chevron-double-right"></i></button>
+                <div class="hero-text">
+                    <h5>Adote <i class="bi bi-flower1"></i></h5>
+                    <h2>Nosso lar temporário</h2>
+                    <p>Conheça os gatinhos disponíveis para adoção</p>
+                    <button>Conheça <i class="bi bi-chevron-double-right"></i></button>
+                </div>
             </div>
         </div>
         <div id="hero-botoes">
             <a href="" id="botao1"></a><a href="" id="botao2"></a><a href="" id="botao3"></a>
         </div>
-        <div id="produtos">
+        <div id="nossos-produtos">
             <h2>Nossos produtos</h2>
-            <div class="produto">
-                <img class="produto-img" src="" alt="">
-                <h3>Cafés</h3>
-                <button>Veja</button>
-            </div>
-            <div class="produto">
-                <img class="produto-img" src="" alt="">
-                <h3>Frapês</h3>
-                <button>Veja</button>
-            </div>
-            <div class="produto">
-                <img class="produto-img" src="" alt="">
-                <h3>Salgados</h3>
-                <button>Veja</button>
-            </div>
-            <div class="produto">
-                <img class="produto-img" src="" alt="">
-                <h3>Linha Pet</h3>
-                <button>Veja</button>
+            <button>Veja o cardápio completo <i class="bi bi-chevron-double-right"></i></button>
+            <div id="produtos">
+                <div class="produto">
+                    <img class="produto-img" src="./imagens/cafe.png" alt="">
+                    <h3>Cafés</h3>
+                    <button>Veja <i class="bi bi-chevron-double-right"></i></button>
+                </div>
+                <div class="produto">
+                    <img class="produto-img" src="./imagens/frape.png" alt="">
+                    <h3>Frapês</h3>
+                    <button>Veja <i class="bi bi-chevron-double-right"></i></button>
+                </div>
+                <div class="produto">
+                    <img class="produto-img" src="./imagens/salgado.png" alt="">
+                    <h3>Salgados</h3>
+                    <button>Veja <i class="bi bi-chevron-double-right"></i></button>
+                </div>
+                <div class="produto">
+                    <img class="produto-img" src="./imagens/churu.png" alt="">
+                    <h3>Linha Pet</h3>
+                    <button>Veja <i class="bi bi-chevron-double-right"></i></button>
+                </div>
             </div>
         </div>
         <div id="adocao">
-            <img src="" alt="">
-            <h2>Adote</h2>
-            <p>Conheça os gatinhos disponíveis para adoção e preencha a ficha de interesse</p>
-            <button>Conheça os gatinhos</button>
+            <img src="./imagens/gatinhos.jpg" alt="">
+            <div id="adocao-txt">
+                <h2>Adote</h2>
+                <p>Conheça os gatinhos disponíveis para adoção e preencha a ficha de interesse</p>
+                <div class="botoes">
+                    <button>Conheça os gatinhos <i class="bi bi-chevron-double-right"></i></button>
+                    <button>Preencha a ficha <i class="bi bi-chevron-double-right"></i></button>
+                </div>
+            </div>
         </div>
     </main>
     <footer>
         <nav>
-            <img id="logo-footer" src="./imagens/Logo claro.svg" alt="Logo Café e Pãozinho">
+            <a href=""><img id="logo-footer" src="./imagens/Logo claro.svg" alt="Logo Café e Pãozinho"></a>
             <ul>
-                <li>Início</li>
-                <li>Cardápio
+                <li><a href="">Início</a></li>
+                <li><a href="">Cardápio</a>
                     <ul>
-                        <li>Cafés</li>
-                        <li>Frapês</li>
-                        <li>Salgados</li>
-                        <li>Linha Pet</li>
+                        <li><a href="">Cafés</a></li>
+                        <li><a href="">Frapês</a></li>
+                        <li><a href="">Salgados</a></li>
+                        <li><a href="">Linha Pet</a></li>
                     </ul>
                 </li>
-                <li>Adoção</li>
-                <li>Sobre nós</li>
-                <li>Contato</li>
+                <li><a href="">Adoção</a></li>
+                <li><a href="">Sobre nós</a></li>
+                <li><a href="">Contato</a></li>
             </ul>
         </nav>
+        <div id="assinatura">
+            <p>Website desenvolvido por Alisson Cavalcanti ®</p>
+        </div>
     </footer>
 </body>
 </html>

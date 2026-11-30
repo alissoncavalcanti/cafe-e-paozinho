@@ -66,8 +66,8 @@ a {
 }
 
 button {
-    background-color: var(--color2);
-    color: var(--color1);
+    background-color: var(--color1);
+    color: var(--color2);
     width: fit-content;
     padding: 10px 25px;
     border-radius: 99px;
@@ -75,8 +75,8 @@ button {
 }
 
 button:hover {
-    background-color: var(--color1);
-    color: var(--color2)
+    background-color: white;
+    color: var(--color1)
 }
 
 .submenu {
@@ -145,7 +145,7 @@ header > nav > ul > li:hover .submenu {
 }
 
 #hero h5 {
-    border: 2px solid var(--color2);
+    border: 2px solid var(--color1);
     padding: 5px 20px;
     width: fit-content;
     border-radius: 99px;
@@ -156,7 +156,7 @@ header > nav > ul > li:hover .submenu {
     color: var(--color1);
     font-size: 56px;
     font-weight: 800;
-    border-bottom: 3px solid var(--color2);
+    border-bottom: 3px solid var(--color1);
     width: fit-content;
     margin-bottom: 15px;
 }
@@ -165,7 +165,11 @@ header > nav > ul > li:hover .submenu {
     color: var(--color1);
 }
 
-#hero button {
+.hero-text {
+    width: fit-content;
+    background-color: var(--color2);
+    padding: 30px;
+    border-radius: 15px;
     
 }
 
@@ -193,4 +197,83 @@ header > nav > ul > li:hover .submenu {
     height: 15px;
     border-radius: 99px;
 
+}
+
+#nossos-produtos h2 {
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--color2)
+}
+
+#nossos-produtos {
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+#produtos {
+    margin-top: 50px !important;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* max-width: 500px; */
+    text-align: center;
+    margin: 0 auto;
+}
+
+.produto {
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#nossos-produtos button {
+    margin: 0 auto;
+}
+
+#adocao {
+    background-color: var(--color2);
+    padding: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+}
+
+#adocao img {
+    border-radius: 15px;
+}
+
+.botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+footer nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+footer nav li a {
+    color: var(--color1)
+}
+
+footer nav li a:hover {
+    color: var(--color2)
+}
+
+#assinatura {
+    background-color: var(--color1);
+}
+
+#assinatura p {
+    color: white;
+    text-align: center;
+    font-family: var(--font2);
+    font-size: 12px;
+    margin: 0;
 }
